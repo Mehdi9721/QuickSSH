@@ -5,9 +5,6 @@ Save a server once with an alias, then connect with a single click. No more typi
 
 *Built by **Mehdi**.*
 
-<!-- Add a screenshot: save it as docs/screenshot.png and uncomment the next line -->
-<!-- ![QuickSSH screenshot](docs/screenshot.png) -->
-
 ---
 
 ## Download and install (no coding needed)
@@ -218,7 +215,7 @@ Issues and pull requests are welcome. For larger changes, please open an issue f
 
 ## License
 
-Released under the [MIT License](LICENSE). Add a `LICENSE` file to the repository root (GitHub can create one for you via **Add file → Create new file → name it `LICENSE`** and choose a template).
+Released under the [Apache License](LICENSE).
 
 ---
 
